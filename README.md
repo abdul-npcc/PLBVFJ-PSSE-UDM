@@ -8,7 +8,7 @@ PLBVFJ is an independent implementation based on the documented PSS/E PLBVFU1 pl
 
 ## Results
 
-[alt text](V1F0J0.png)
+![alt text](V1F0J0.png)
 
 ![alt text](V0F1J0.png)
 
