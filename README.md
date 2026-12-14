@@ -16,7 +16,7 @@ PLBVFJ is an independent implementation based on the documented PSS/E PLBVFU1 pl
 
 ## Files!
 
-- `dll/psse35/` contains the DLL and sample DYR record.
+- `dll/psse35/` contains the dll file for PSS/E 35.
 - `test network/` contains SMIB.sav, SMIB.dyr and VFJ.plb.
 
 

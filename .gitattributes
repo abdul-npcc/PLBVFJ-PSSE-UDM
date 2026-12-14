@@ -1,2 +1,10 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+*.f    linguist-language=Fortran
+*.F    linguist-language=Fortran
+*.for  linguist-language=Fortran
+*.FOR  linguist-language=Fortran
+*.flx  linguist-language=Fortran
+*.FLX  linguist-language=Fortran
+*.f90  linguist-language=Free-form-Fortran
+*.F90  linguist-language=Free-form-Fortran
